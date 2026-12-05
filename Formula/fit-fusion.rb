@@ -3,14 +3,14 @@ class FitFusion < Formula
   desc "Merge, inspect and query cycling FIT activities"
   homepage "https://github.com/andrew0928/fit-fusion"
   license "MIT"
-  url "https://github.com/andrew0928/fit-fusion/releases/download/v0.2.6/fit-fusion-v0.2.6-macos-arm64.tar.gz"
-  version "0.2.6"
-  sha256 "e8ef86b551d654311ae6d9a429b933a66419e19bfdfff7683a800394747393a6"
+  url "https://github.com/andrew0928/fit-fusion/releases/download/v0.3.0/fit-fusion-v0.3.0-macos-arm64.tar.gz"
+  version "0.3.0"
+  sha256 "7f4a3c52382f48aee79948633b98d21d400abe16727f3b4c5f06c2ddcbe797b6"
 
   depends_on arch: :arm64
   depends_on :macos
 
-  TOOLS = %w[fit-merge fit-inspector fit-query-files fit-query-apple fit-query-garmin].freeze
+  TOOLS = %w[fit-merge fit-inspector fit-query-files fit-query-apple fit-query-garmin fit-archive].freeze
 
   def install
     bin.install(*TOOLS)
