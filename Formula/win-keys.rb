@@ -2,7 +2,6 @@ class WinKeys < Formula
   desc "Windows-style Finder and lock shortcuts for macOS"
   homepage "https://github.com/andrew0928/win-keys"
   url "https://github.com/andrew0928/win-keys/releases/download/v0.1.0/win-keys-v0.1.0-macos-arm64.tar.gz"
-  version "0.1.0"
   sha256 "bea29f99810f20b84cb2950ae36779dca16e4fb5abf0920f7694e22d49d8d73c"
   license "MIT"
 
