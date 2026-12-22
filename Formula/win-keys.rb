@@ -1,8 +1,8 @@
 class WinKeys < Formula
-  desc "Windows-style Finder and lock shortcuts for macOS"
+  desc "Keyboard shortcuts for macOS Spaces, Finder and screen locking"
   homepage "https://github.com/andrew0928/win-keys"
-  url "https://github.com/andrew0928/win-keys/releases/download/v0.1.0/win-keys-v0.1.0-macos-arm64.tar.gz"
-  sha256 "bea29f99810f20b84cb2950ae36779dca16e4fb5abf0920f7694e22d49d8d73c"
+  url "https://github.com/andrew0928/win-keys/releases/download/v0.2.0/win-keys-v0.2.0-macos-arm64.tar.gz"
+  sha256 "d204ac53c17853ef5d74a697328f607e269287ba7a3bec9b42d9056b14b06860"
   license "MIT"
 
   depends_on arch: :arm64
@@ -21,6 +21,8 @@ class WinKeys < Formula
 
   test do
     assert_equal "win-keys #{version}", shell_output("#{bin}/win-keys --version").strip
-    assert_match "doctor", shell_output("#{bin}/win-keys --help")
+    help = shell_output("#{bin}/win-keys --help")
+    assert_match "doctor", help
+    assert_match "monitors", help
   end
 end
