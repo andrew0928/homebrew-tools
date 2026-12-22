@@ -1,8 +1,8 @@
 class WinKeys < Formula
-  desc "Keyboard shortcuts for macOS Spaces, Finder and screen locking"
+  desc "Keyboard shortcuts for macOS Spaces, Finder and system controls"
   homepage "https://github.com/andrew0928/win-keys"
-  url "https://github.com/andrew0928/win-keys/releases/download/v0.2.0/win-keys-v0.2.0-macos-arm64.tar.gz"
-  sha256 "d204ac53c17853ef5d74a697328f607e269287ba7a3bec9b42d9056b14b06860"
+  url "https://github.com/andrew0928/win-keys/releases/download/v0.3.0/win-keys-v0.3.0-macos-arm64.tar.gz"
+  sha256 "c594324e4c7e41d36a3c9802f10a20678e8b5881f4ad87f4e72b05584bf4cfea"
   license "MIT"
 
   depends_on arch: :arm64
@@ -24,5 +24,8 @@ class WinKeys < Formula
     help = shell_output("#{bin}/win-keys --help")
     assert_match "doctor", help
     assert_match "monitors", help
+    assert_match "Option+S", help
+    assert_match "Option+I", help
+    assert_match "Option+A", help
   end
 end
