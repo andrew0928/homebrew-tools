@@ -1,8 +1,8 @@
 class WinKeys < Formula
   desc "Keyboard shortcuts for macOS Spaces, Finder and system controls"
   homepage "https://github.com/andrew0928/win-keys"
-  url "https://github.com/andrew0928/win-keys/releases/download/v0.3.1/win-keys-v0.3.1-macos-arm64.tar.gz"
-  sha256 "1e57166779ccc2c05dc200ecdcdabe588579eb6f230e6848fa6bb11e6567da7e"
+  url "https://github.com/andrew0928/win-keys/releases/download/v0.3.2/win-keys-v0.3.2-macos-arm64.tar.gz"
+  sha256 "4fcfd11ff4555a77db97e540e195b4415657002f9899bf603ffe94a0431f335d"
   license "MIT"
 
   depends_on arch: :arm64
@@ -10,7 +10,7 @@ class WinKeys < Formula
 
   def install
     bin.install "win-keys"
-    doc.install "LICENSE", "RUST-LIBRARY-COPYRIGHT.html"
+    doc.install "LICENSE", "RUST-LIBRARY-COPYRIGHT.html", "THIRD-PARTY.txt"
   end
 
   service do
@@ -27,5 +27,7 @@ class WinKeys < Formula
     assert_match "Option+S", help
     assert_match "Option+I", help
     assert_match "Option+A", help
+    assert_match "accessibility", shell_output("#{bin}/win-keys --skill")
+    assert_match "Andrew Wu", shell_output("#{bin}/win-keys --skill author")
   end
 end
