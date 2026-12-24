@@ -1,8 +1,8 @@
 class WinKeys < Formula
   desc "Keyboard shortcuts for macOS Spaces, Finder and system controls"
   homepage "https://github.com/andrew0928/win-keys"
-  url "https://github.com/andrew0928/win-keys/releases/download/v0.3.7/win-keys-v0.3.7-macos-arm64.tar.gz"
-  sha256 "8bdfcf800a21bc00b09365033a2c58a5240a53735152e56cd6a0288bc9d81575"
+  url "https://github.com/andrew0928/win-keys/releases/download/v0.3.8/win-keys-v0.3.8-macos-arm64.tar.gz"
+  sha256 "28f36d3a9f7a7518d27d97cefd845b858b32fe64006cb63b4ebc37c6bad466a0"
   license "MIT"
 
   depends_on arch: :arm64

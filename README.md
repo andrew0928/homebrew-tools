@@ -51,3 +51,23 @@ Earlier releases install the tools available at the time. Version 0.1.0 provides
 ### Where releases come from
 
 FIT Fusion publishes its Apple Silicon archives and SHA-256 checksums on its [GitHub Releases page](https://github.com/andrew0928/fit-fusion/releases). Publishing a stable `vMAJOR.MINOR.PATCH` release with its assets triggers a workflow in that repository. It verifies the archives and updates this tap’s versioned formulas and current stable formula. Homebrew reads those formulas during `brew update` and verifies the selected download during installation.
+
+## win-keys
+
+[win-keys](https://github.com/andrew0928/win-keys) adds fixed keyboard shortcuts for Finder, system controls and Spaces on Apple Silicon Macs. Press **Option + E** to open a Finder window. Hold **left Option + a display number (1–9)** to see its Spaces, then press **J / L** or **← / →** to switch, or **I** to focus the frontmost eligible window on that display.
+
+```sh
+brew install andrew0928/tools/win-keys
+win-keys --skill accessibility
+```
+
+Follow the guide to grant Accessibility access to the installed `win-keys` executable. Terminal does not need this permission. You can also ask your agent to run `win-keys --skill` and walk you through setup and verification.
+
+After granting access, start the service for this login session and check the display numbers.
+
+```sh
+brew services run win-keys
+win-keys monitors
+```
+
+Run `brew services stop win-keys` to stop the shortcuts. When upgrading, stop the service first and check the new executable’s permission before starting it again. See the [setup and upgrade guide](https://github.com/andrew0928/win-keys#readme) and [release downloads](https://github.com/andrew0928/win-keys/releases).
